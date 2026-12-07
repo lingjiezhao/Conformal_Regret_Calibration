@@ -1,0 +1,9 @@
+/codes/results/
+__pycache__/
+*.py[cod]
+*.log
+*.lic
+.venv/
+.env
+.env.*
+.pytest_cache/
